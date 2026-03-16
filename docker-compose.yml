@@ -1,0 +1,12 @@
+services:
+  hackernewsbeststories.api:
+    build:
+      context: .
+      dockerfile: HackerNewsBestStories.Api/Dockerfile
+    image: hackernewsbeststories-api:latest
+    container_name: hackernewsbeststories-api
+    ports:
+      - "8080:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_URLS: http://+:8080
